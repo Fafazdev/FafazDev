@@ -12,13 +12,10 @@ Pratico diariamente para fortalecer minhas habilidades em Git e GitHub, além de
 Acredito que a tecnologia é uma ferramenta poderosa para resolver problemas e estou sempre em busca de novos desafios.
 
 🎨 Lado Criativo:
-
-Tenho um olhar atento ao design e à estética visual.
-
-Exploro a criação e edição de imagens como um hobby que complementa minha visão no desenvolvimento de interfaces.
+Busco aplicar um olhar cuidadoso à experiência do usuário, focando na criação de interfaces que sejam intuitivas e visualmente organizadas. Acredito que a criatividade no desenvolvimento de software está em projetar caminhos simples para solucionar problemas complexos, garantindo clareza e fluidez em cada interação.
 
 💡 Filosofia:
-Sou movido pela curiosidade e pelo desejo de aprender algo novo todos os dias. Valorizo muito a troca de experiências e estou sempre disposto a colaborar, compartilhar conhecimento e crescer junto com a comunidade tech.
+Vejo o desenvolvimento de software como uma ferramenta para simplificar a vida e resolver problemas reais. Foco em construir uma base sólida de conhecimento, onde cada erro é uma oportunidade de aprendizado e cada acerto um passo rumo a soluções mais eficientes.
 
 📬 Entre em contato:
 
