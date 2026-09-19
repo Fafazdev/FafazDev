@@ -1,8 +1,6 @@
 👋 Olá! Eu sou Rafael
 Sou formado como Técnico em Análise e Desenvolvimento de Sistemas pela ETEC e atualmente sigo minha formação acadêmica cursando ADS na FATEC.
 
-Minha trajetória na tecnologia é focada em Java, Spring Boot, API REST e nos fundamentos do desenvolvimento web. Busco constantemente transformar lógica e código em soluções criativas, funcionais e que gerem impacto real.
-
 📚 Evolução e Aprendizado:
 
 Atualmente, dedico meus estudos ao desenvolvimento de projetos focados em evolução técnica e aprendizado constante.
